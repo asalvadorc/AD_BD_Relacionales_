@@ -1,8 +1,10 @@
 # Guía de estudio
 
-El **T5. BD relacionales** enseña a acceder a datos desde Kotlin mediante **JDBC**: primero con SQLite y después con PostgreSQL. Sigue el orden del menú lateral.
+## T5. BD relacionales
 
-## Recorrido recomendado
+En este tema aprenderás a acceder a datos desde Kotlin mediante **JDBC**: primero con SQLite y después con PostgreSQL. Sigue el orden del menú lateral.
+
+### Recorrido recomendado
 
 | Orden | Apartado | Qué aprenderás |
 |---|---|---|
@@ -19,14 +21,14 @@ El **T5. BD relacionales** enseña a acceder a datos desde Kotlin mediante **JDB
 | 11 | [Funciones y procedimientos almacenados](Procedimientos.md) | Crear e invocar lógica almacenada desde Kotlin. |
 | 12 | [Ejercicio obligatorio de PostgreSQL](Ejercicio_PostgreSQL.md) | Comprobar el acceso a geo y la ejecución de funciones y procedimientos. |
 
-## Comprobaciones durante el recorrido
+### Comprobaciones durante el recorrido
 
 - **Antes del CRUD:** puedes abrir `Tienda.sqlite` desde Kotlin y ejecutar una consulta.
 - **Antes del ejercicio SQLite:** sabes parametrizar las sentencias, mapear resultados, cerrar recursos y revertir una transacción.
 - **Antes del código PostgreSQL:** las tablas `comarca`, `poblacio` e `institut` existen y contienen datos en DBeaver.
 - **Antes de invocar una función o procedimiento:** lo has creado y comprobado en PostgreSQL.
 
-## Evaluación y continuidad
+### Evaluación y continuidad
 
 Consulta los [resultados de aprendizaje y criterios de evaluación](RA_CE.md). El ejercicio SQLite y la práctica PostgreSQL recogen evidencias del trabajo con JDBC del RA2.
 
